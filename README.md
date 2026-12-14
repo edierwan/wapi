@@ -1,3 +1,5 @@
+> This repository has moved to https://git.getouch.my/getouch/wapi
+
 # WAPI — WhatsApp-first SaaS Platform
 
 Production: https://wapi.getouch.co
